@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Kochi!</title>
+  <link rel="icon" href="4321.png">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Dancing+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="gallery.html">Scrapbook</a>
+    <a href="video.html">Video</a>
+  </nav>
+  <header id="landing">
+    🎉 Happy Birthday Kochi! 🎂
+    <br />
+    <img src="1234.png" alt="Kochi's Birthday Photo" />
+    <br>
+    <button class="button" onclick="location.href=`timeline.html`">Move to Timeline</button>
+  </header>
+
+  <footer>
+    Made with ❤️ for Kochi 
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script>
+    window.onload = () => {
+      confetti({
+        particleCount: 200,
+        spread: 90,
+        origin: { y: 0.6 }
+      });
+    };
+  </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scrapbook Gallery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&family=Dancing+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="timeline.html">Timeline</a>
+    <a href="gallery.html">Scrapbook</a>
+    <a href="video.html">Video</a>
+  </nav>
+  <section id="gallery" class="section">
+    <h2>📸 Our Scrapbook Gallery</h2>
+    <div class="gallery-grid" id="galleryGrid"></div>
+    <br>
+    <button class="button" onclick="location.href=`video.html`">Move to Video</button>
+  </section>
+  <footer>
+    Made with ❤️ for Kochi 
+  </footer>
+  <script>
+   
+   const galleryImages = [
+      { src: "img1.jpg", desc: "Our very first selfie! Those idiotic smiles!:) Also the day you didn't recognize me 📷" },
+      { src: "img2.jpg", desc: "That first Ramp together 🏞️" },
+      { src: "img3.jpg", desc: "Celebrating your birthday last year 🎉" },
+      { src: "img4.jpg", desc: "Our Chaotic RoadTrip😂" },
+      { src: "img5.jpg", desc: "That Saraswati Pujo with the most laughter! 🌟" },
+      { src: "img6.jpg", desc: "Pandel Hopping ..😄" },
+      { src: "img7.jpg", desc: "Pujo-Shopping day! Matching outfits forever 👗🛍️" },
+      { src: "img8.jpg", desc: "Those unfiltered smiles 💕" },
+      { src: "img9.jpg", desc: "Tech-HETC wala Bakchodi🧺" },
+      { src: "img10.jpg", desc: "Controversyyyyyyyyyyyyy 🌧️" },
+      { src: "img11.png", desc: "College fest shenanigans 🎭" },
+      { src: "img12.jpg", desc: "That one unexpected perfect day 🌈" },
+      { src: "img13.jpg", desc: "Heppy diwali ,Heppy diwali!   Abey Diwali nahi holi haii😂🗣️" },
+      { src: "img14.jpg", desc: "3rd-Year Fest : The Album of good memories🕺💃" },
+      { src: "img15.jpg", desc: "Almost at the end ;) 🚗✨" },
+      { src: "img16.jpg", desc: "To the Trio that were, are and will be inseparable" }
+    ];
+    const galleryGrid = document.getElementById("galleryGrid");
+    galleryImages.forEach(img => {
+      const card = document.createElement('div');
+      card.className = 'memory-card';
+      const image = document.createElement('img');
+      image.src = img.src;
+      image.alt = img.desc;
+      const caption = document.createElement('p');
+      caption.innerText = img.desc;
+      card.appendChild(image);
+      card.appendChild(caption);
+      galleryGrid.appendChild(card);
+    });
+  </script>
+</body>
+</html>
